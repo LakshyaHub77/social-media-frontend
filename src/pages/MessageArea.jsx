@@ -9,7 +9,7 @@ import SenderMessage from '../components/SenderMessage'
 import { serverUrl } from "../App.jsx"
 import axios from 'axios'
 import { setMessages, setSelectedUser } from '../redux/messageSlice.js'
-import ReceiverMessage from '../components/receiverMessage.jsx'
+import ReceiverMessage from '../components/ReceiverMessage.jsx'
 
 function MessageArea() {
     const { selectedUserId } = useParams()

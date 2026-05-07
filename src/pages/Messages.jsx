@@ -2,7 +2,7 @@ import React from 'react';
 import { IoMdArrowRoundBack } from 'react-icons/io';
 import { useDispatch, useSelector } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
-import OnlineUsers from '../components/onlineUsers';
+import OnlineUsers from '../components/OnlineUsers';
 import { setSelectedUser } from '../redux/messageSlice';
 import defImg from "../assets/default.webp";
 
